@@ -1,6 +1,6 @@
 # Degree 1,000 benchmark
 
-[Plot](pareto.svg) · [Sweep means](comparison.csv) · [Reference means](baselines.csv) · [Plot script](../../scripts/plot_degree1000.py)
+[Uniform](pareto_uniform.png) · [Clustered](pareto_cluster.png) · [Side-by-side detail](pareto.svg) · [Sweep means](comparison.csv) · [Reference means](baselines.csv) · [Plot script](../../scripts/plot_degree1000.py)
 
 ## Inputs
 
@@ -41,4 +41,4 @@ Each CSV row reports arithmetic means of wirelength $L$ and maximum source-to-si
 
 To reproduce the radius-constrained table, filter each method to rows with $R \le 1.05 R_{\mathrm{CL}}$ and select the smallest $L$. The selected parameters are 0.7, 0.4 and 0.15 for uniform nets and 0.8, 0.5 and 0.15 for clustered nets, in basement, enhancement and SALT order. Savings are relative to the selected SALT wirelength. This is a comparison of measured means, not a per-net guarantee.
 
-To redraw the chart, install Matplotlib and run `python scripts/plot_degree1000.py` from the repository root. The script checks sweep coverage, sample counts and finite positive means. It reads the checked-in CSVs directly and does not require a GPU.
+To redraw all three charts, install Matplotlib and run `python scripts/plot_degree1000.py` from the repository root. The script checks sweep coverage, sample counts and finite positive means. It reads the checked-in CSVs directly and does not require a GPU.

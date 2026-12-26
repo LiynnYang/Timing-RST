@@ -25,9 +25,17 @@ Both modes route local blocks in batches. **enhancement** also tries alternative
 
 #### Wirelength and radius across settings
 
-Each panel compares the same 1,000 nets across **basement**, **enhancement** and [SALT](https://github.com/chengengjie/salt). Each marker represents one parameter setting. Smaller values on both axes are better.
+Each chart compares **basement**, **enhancement** and [SALT](https://github.com/chengengjie/salt) on the same 1,000 nets within one distribution. Markers show all tested settings. Lines connect only the non-dominated points for each method. Lower left is better.
 
-[![Wirelength and radius of basement, enhancement and SALT on uniform and clustered nets. The lower row enlarges the low-radius region.](results/degree1000/pareto.png)](results/degree1000/pareto.svg)
+##### Uniform nets
+
+![Degree 1,000 uniform nets. Normalized wirelength versus maximum path length for basement, enhancement and SALT, with FLUTE and CL references.](results/degree1000/pareto_uniform.png)
+
+##### Clustered nets
+
+![Degree 1,000 clustered nets. Normalized wirelength versus maximum path length for basement, enhancement and SALT, with FLUTE and CL references.](results/degree1000/pareto_cluster.png)
+
+[Compare both distributions side by side with low-radius detail](results/degree1000/pareto.png)
 
 **How much wirelength is needed for a given radius?** For a mean radius at most 1.05 times the CL reference, the table gives the shortest mean wirelength among tested settings that meet the bound. Values are in the input coordinate units. No interpolation is used.
 
