@@ -70,7 +70,7 @@ class TripleGATLayer(nn.Module):
         # return self.W(torch.cat([h1, h2, h3], dim=-1))
 
 
-class TripleGATLayerV2(nn.Module):
+class DirectionalTripleGATLayer(nn.Module):
     def __init__(self, in_features, out_features, num_heads, temperature=1, attn_dropout=0.1):
         super().__init__()
         self.temperature = temperature

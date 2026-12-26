@@ -1,0 +1,4 @@
+# Inference on Linux. Install a matching CUDA PyTorch build first.
+numpy>=1.26
+torch>=2.6
+triton>=3.2

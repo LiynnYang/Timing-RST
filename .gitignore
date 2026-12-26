@@ -9,3 +9,9 @@ _upstream/
 .vscode/
 CMakeFiles/
 CMakeCache.txt
+
+# Inference outputs and locally compiled extension modules
+/large/native/*.so
+/results/small/
+/results/basement/
+/results/enhancement/

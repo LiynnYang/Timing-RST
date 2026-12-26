@@ -1,0 +1,6 @@
+dataset,degree,nets,method,weight,salt_epsilon,method_ms_net,salt_ms_net,salt_time_over_method,sparse_rows,fallback_rows,multi_weight_nets,swap_nets,rotated_nets
+small,30,1000,small,0.5,0.15,0.742672386,0.273834,0.368714,8000,0,,,
+uniform,1000,1000,basement,0.5,0.15,27.358915184,42.0278,1.536165,176856,0,0,959,928
+uniform,1000,1000,enhancement,0.5,0.15,44.63355231,42.0278,0.941619,121108,0,867,369,337
+cluster,1000,1000,basement,0.5,0.15,32.137101959,216.304,6.730663,202944,0,0,993,989
+cluster,1000,1000,enhancement,0.5,0.15,70.425280334,216.304,3.071397,197036,0,974,910,898

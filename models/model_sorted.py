@@ -15,7 +15,7 @@ import time
 from torch.distributions.categorical import Categorical
 from models.utils import Embedder, Pointer, Glimpse
 from models.self_attn import Encoder
-from models.gcn import GCNLayerV2
+from models.gcn import DirectionalGCNLayer
 from models.gat import TripleGATLayer
 """
 generate the edge on graph from start point one by one
@@ -48,8 +48,8 @@ class TripleGNN(nn.Module):
     # TODO:注意力机制不对称的
     def __init__(self, in_feats, hid_feats, out_feats, channels=5):
         super().__init__()
-        self.conv1 = GCNLayerV2(in_feats, hid_feats, channels)
-        self.conv2 = GCNLayerV2(hid_feats, out_feats, channels)
+        self.conv1 = DirectionalGCNLayer(in_feats, hid_feats, channels)
+        self.conv2 = DirectionalGCNLayer(hid_feats, out_feats, channels)
         # self.bn1 = nn.BatchNorm1d(hid_feats)  # 对小批量(mini-batch)的2d或3d输入进行批标准化(Batch Normalization)操作
         # self.bn2 = nn.BatchNorm1d(out_feats)
 

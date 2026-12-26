@@ -35,9 +35,9 @@ class GCNLayer(nn.Module):
         return torch.matmul(adj_normal, h).mean(1)
 
 
-class GCNLayerV2(nn.Module):
+class DirectionalGCNLayer(nn.Module):
     def __init__(self, in_features, out_features, out_channels, bias=False):
-        super(GCNLayerV2, self).__init__()
+        super(DirectionalGCNLayer, self).__init__()
         self.conv1 = GCNLayer(in_features, out_features, out_channels, bias)
         self.conv2 = GCNLayer(in_features, out_features, out_channels, bias)
         self.conv3 = GCNLayer(in_features, out_features, out_channels, bias)
